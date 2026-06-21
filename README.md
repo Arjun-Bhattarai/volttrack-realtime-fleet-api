@@ -101,7 +101,23 @@ To build a **smart transport demand system** that helps:
 * Cities improve public transport efficiency
 
 ---
+## 🤖 MCP Integration
 
+Accessible to MCP-compatible AI assistants (Cursor, Claude Desktop, Windsurf, Cline, VS Code) via
+[GitMCP](https://gitmcp.io/Arjun-Bhattarai/fleet-pulse).
+
+### Configuration
+
+```json
+{
+  "servers": {
+    "LLMs Docs": {
+      "type": "sse",
+      "url": "https://gitmcp.io/Arjun-Bhattarai/fleet-pulse"
+    }
+  }
+}
+```
 ## 👨‍💻 Author
 
 Built as a backend system learning project using FastAPI and modern backend architecture.
